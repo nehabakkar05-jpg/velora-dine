@@ -1,0 +1,509 @@
+
+/* =====================================
+   VELORA ABOUT PAGE
+   LUXURY BURGUNDY + CHAMPAGNE GOLD
+===================================== */
+
+.velora-about {
+  background: #211517;
+  color: #F8F0E5;
+  font-family: "DM Sans", sans-serif;
+  overflow: hidden;
+}
+
+.velora-about h1,
+.velora-about h2,
+.velora-about h3 {
+  font-family: "Playfair Display", serif;
+}
+
+/* HERO */
+
+.about-hero {
+  padding: 100px 0;
+  background:
+    radial-gradient(circle at center, rgba(110, 40, 50, 0.35), transparent 60%),
+    linear-gradient(135deg, #211517, #4A101C);
+  border-bottom: 1px solid rgba(201, 164, 92, 0.25);
+}
+
+.about-eyebrow {
+  color: #C9A45C;
+  font-size: 11px;
+  letter-spacing: 4px;
+  font-weight: 700;
+}
+
+.about-hero h1 {
+  font-size: clamp(42px, 6vw, 72px);
+  line-height: 1.2;
+  color: #F8F0E5;
+  margin: 25px 0;
+}
+
+.about-hero h1 span {
+  color: #C9A45C;
+  font-style: italic;
+}
+
+.about-hero p {
+  color: #D7C3B2;
+  font-size: 15px;
+}
+
+.about-hero-divider {
+  color: #C9A45C;
+  font-size: 28px;
+  margin: 25px 0;
+}
+
+.about-breadcrumb {
+  color: #BDA9A4;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+/* STORY */
+
+.about-story {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #F8F0E5, #E9DCD0);
+  color: #211517;
+}
+
+.about-story-image {
+  position: relative;
+  padding: 0 30px 30px 0;
+}
+
+.about-story-image img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.about-story-image::after {
+  content: "";
+  position: absolute;
+  width: 75%;
+  height: 75%;
+  right: 0;
+  bottom: 0;
+  border: 2px solid #C9A45C;
+  z-index: -1;
+}
+
+.about-image-label {
+  position: absolute;
+  left: 25px;
+  bottom: 10px;
+  padding: 18px 25px;
+  background: #4A101C;
+  color: #F8F0E5;
+}
+
+.about-image-label span {
+  font-size: 10px;
+  color: #C9A45C;
+  letter-spacing: 3px;
+}
+
+.about-image-label h3 {
+  font-size: 22px;
+  margin: 8px 0 0;
+}
+
+.about-story-content {
+  padding-left: 35px;
+}
+
+.about-section-label {
+  color: #C9A45C;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.about-story-content h2 {
+  color: #4A101C;
+  font-size: clamp(35px, 4vw, 50px);
+  line-height: 1.3;
+  margin: 20px 0;
+}
+
+.about-story-content h2 span {
+  display: block;
+  color: #9B7143;
+  font-style: italic;
+}
+
+.about-gold-line {
+  color: #9B7143;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.about-story-content p {
+  color: #62504B;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+.about-story-btn {
+  display: inline-block;
+  background: #4A101C;
+  color: #C9A45C;
+  padding: 15px 25px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-decoration: none;
+  margin-top: 15px;
+  transition: 0.3s ease;
+}
+
+.about-story-btn:hover {
+  background: #C9A45C;
+  color: #211517;
+  transform: translateY(-3px);
+}
+
+/* PHILOSOPHY */
+
+.about-philosophy {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #35121C, #211517);
+}
+
+.about-heading h2 {
+  color: #C9A45C;
+  font-size: clamp(38px, 5vw, 55px);
+  margin: 20px 0;
+}
+
+.about-heading p {
+  color: #D7C3B2;
+  font-size: 14px;
+}
+
+.philosophy-card {
+  height: 100%;
+  padding: 40px 30px;
+  background: linear-gradient(145deg, #4A2029, #2B171A);
+  border: 1px solid rgba(201, 164, 92, 0.25);
+  position: relative;
+  transition: 0.4s ease;
+}
+
+.philosophy-card:hover {
+  transform: translateY(-8px);
+  border-color: #C9A45C;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+.philosophy-number {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  color: rgba(201, 164, 92, 0.4);
+  font-size: 13px;
+}
+
+.philosophy-icon {
+  color: #C9A45C;
+  font-size: 38px;
+  margin-bottom: 25px;
+}
+
+.philosophy-card h3 {
+  color: #F8F0E5;
+  font-size: 25px;
+  margin-bottom: 18px;
+}
+
+.philosophy-card p {
+  color: #BDA9A4;
+  font-size: 13px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* CHEF */
+
+.about-chef {
+  padding: 100px 0;
+  background: #F8F0E5;
+  color: #211517;
+}
+
+.about-chef-image {
+  overflow: hidden;
+  border: 8px solid #E9DCD0;
+  box-shadow: 0 15px 35px rgba(33, 21, 23, 0.12);
+}
+
+.about-chef-image img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  transition: 0.6s ease;
+}
+
+.about-chef-image:hover img {
+  transform: scale(1.05);
+}
+
+.about-chef-content {
+  padding-left: 35px;
+}
+
+.about-chef-content h2 {
+  color: #4A101C;
+  font-size: clamp(35px, 4vw, 50px);
+  line-height: 1.3;
+  margin: 20px 0;
+}
+
+.about-chef-content h2 span {
+  display: block;
+  color: #9B7143;
+  font-style: italic;
+}
+
+.about-chef-content p {
+  color: #62504B;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+
+.chef-signature {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+.chef-signature span {
+  color: #4A101C;
+  font-family: "Playfair Display", serif;
+  font-size: 32px;
+  font-style: italic;
+}
+
+.chef-signature small {
+  color: #9B7143;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+/* VALUES */
+
+.about-values {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #E9DCD0, #F8F0E5);
+  color: #211517;
+}
+
+.about-values .about-heading h2 {
+  color: #4A101C;
+}
+
+.about-values .about-heading p {
+  color: #62504B;
+}
+
+.about-value-box {
+  height: 100%;
+  padding: 35px 30px;
+  background: #F8F0E5;
+  border: 1px solid rgba(155, 113, 67, 0.3);
+  transition: 0.3s ease;
+}
+
+.about-value-box:hover {
+  background: #4A101C;
+  transform: translateY(-6px);
+}
+
+.about-value-box span {
+  color: #9B7143;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.about-value-box h3 {
+  color: #4A101C;
+  font-size: 25px;
+  margin: 20px 0;
+  transition: 0.3s ease;
+}
+
+.about-value-box p {
+  color: #62504B;
+  font-size: 13px;
+  line-height: 1.8;
+  transition: 0.3s ease;
+}
+
+.about-value-box:hover h3 {
+  color: #C9A45C;
+}
+
+.about-value-box:hover p {
+  color: #D7C3B2;
+}
+
+/* QUOTE */
+
+.about-quote {
+  padding: 90px 0;
+  background: linear-gradient(135deg, #211517, #4A101C);
+  border-top: 1px solid rgba(201, 164, 92, 0.25);
+  border-bottom: 1px solid rgba(201, 164, 92, 0.25);
+}
+
+.quote-symbol {
+  color: #C9A45C;
+  font-family: "Playfair Display", serif;
+  font-size: 90px;
+  line-height: 1;
+}
+
+.about-quote h2 {
+  color: #F8F0E5;
+  font-size: clamp(35px, 5vw, 55px);
+  line-height: 1.4;
+}
+
+.about-quote h2 span {
+  color: #C9A45C;
+  font-style: italic;
+}
+
+.about-quote p {
+  color: #D7C3B2;
+  font-size: 14px;
+  margin-top: 25px;
+}
+
+/* CTA */
+
+.about-cta {
+  padding: 90px 0;
+  background: linear-gradient(135deg, #35121C, #211517);
+}
+
+.about-cta h2 {
+  color: #C9A45C;
+  font-size: clamp(35px, 5vw, 55px);
+  margin: 20px 0;
+}
+
+.about-cta p {
+  color: #D7C3B2;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.about-cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.about-cta-btn,
+.about-cta-outline {
+  padding: 15px 25px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.about-cta-btn {
+  background: #C9A45C;
+  color: #211517;
+}
+
+.about-cta-btn:hover {
+  background: #F8F0E5;
+  color: #4A101C;
+  transform: translateY(-3px);
+}
+
+.about-cta-outline {
+  border: 1px solid #C9A45C;
+  color: #F8F0E5;
+}
+
+.about-cta-outline:hover {
+  background: #C9A45C;
+  color: #211517;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+  .about-story-content,
+  .about-chef-content {
+    padding-left: 10px;
+  }
+
+  .about-story-image img,
+  .about-chef-image img {
+    height: 380px;
+  }
+}
+
+@media (max-width: 767px) {
+  .about-hero {
+    padding: 70px 0;
+  }
+
+  .about-story,
+  .about-philosophy,
+  .about-chef,
+  .about-values {
+    padding: 65px 0;
+  }
+
+  .about-story-image img,
+  .about-chef-image img {
+    height: 320px;
+  }
+
+  .about-story-content h2,
+  .about-chef-content h2 {
+    font-size: 37px;
+  }
+
+  .about-quote,
+  .about-cta {
+    padding: 65px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-hero h1 {
+    font-size: 38px;
+  }
+
+  .about-story-image img,
+  .about-chef-image img {
+    height: 270px;
+  }
+
+  .about-image-label {
+    left: 15px;
+    padding: 14px 18px;
+  }
+
+  .philosophy-card,
+  .about-value-box {
+    padding: 30px 22px;
+  }
+}

@@ -1,0 +1,231 @@
+
+/* =====================================
+   VELORA LUXURY RESTAURANT FOOTER
+===================================== */
+
+.velora-footer {
+  background: linear-gradient(135deg, #211517, #35121C, #211517);
+  color: #F8F0E5;
+  padding-top: 75px;
+  font-family: "DM Sans", sans-serif;
+  border-top: 1px solid rgba(201, 164, 92, 0.3);
+}
+
+/* BRAND */
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  margin-bottom: 22px;
+}
+
+.footer-logo-icon {
+  font-family: "Playfair Display", serif;
+  font-size: 40px;
+  font-weight: bold;
+  color: #C9A45C;
+  border-right: 1px solid #C9A45C;
+  padding-right: 12px;
+}
+
+.footer-brand h2 {
+  color: #F8F0E5;
+  font-family: "Playfair Display", serif;
+  font-size: 29px;
+  letter-spacing: 5px;
+  margin: 0;
+  transition: 0.3s ease;
+}
+
+.footer-brand:hover h2 {
+  color: #C9A45C;
+}
+
+.footer-description {
+  color: #C8B8B5;
+  font-size: 13px;
+  line-height: 1.9;
+  max-width: 340px;
+  margin-bottom: 25px;
+}
+
+/* SOCIAL ICONS */
+
+.footer-socials {
+  display: flex;
+  gap: 12px;
+}
+
+.footer-socials a {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid rgba(201, 164, 92, 0.4);
+  color: #C9A45C;
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.footer-socials a:hover {
+  background: #C9A45C;
+  color: #211517;
+  transform: translateY(-4px);
+}
+
+/* HEADINGS */
+
+.footer-heading {
+  font-family: "Playfair Display", serif;
+  font-size: 17px;
+  color: #C9A45C;
+  letter-spacing: 1.5px;
+  margin-bottom: 27px;
+  position: relative;
+  padding-bottom: 13px;
+}
+
+.footer-heading::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 35px;
+  height: 2px;
+  background: #C9A45C;
+}
+
+/* LINKS */
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 15px;
+}
+
+.footer-links a {
+  color: #C8B8B5;
+  text-decoration: none;
+  font-size: 13px;
+  transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #C9A45C;
+  padding-left: 7px;
+}
+
+/* OPENING HOURS */
+
+.footer-hours p {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: #C8B8B5;
+  font-size: 12px;
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid rgba(248, 240, 229, 0.1);
+}
+
+.footer-hours p span:last-child {
+  color: #C9A45C;
+  white-space: nowrap;
+}
+
+/* CONTACT */
+
+.footer-contact p {
+  color: #C8B8B5;
+  font-size: 12px;
+  margin-bottom: 17px;
+}
+
+.footer-contact-icon {
+  color: #C9A45C;
+  margin-right: 10px;
+  font-size: 16px;
+}
+
+.footer-reserve-btn {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 13px 18px;
+  background: #C9A45C;
+  color: #211517;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.footer-reserve-btn:hover {
+  background: #F8F0E5;
+  color: #4A101C;
+  transform: translateY(-3px);
+}
+
+/* BOTTOM */
+
+.footer-bottom {
+  margin-top: 65px;
+  padding: 22px 0;
+  border-top: 1px solid rgba(201, 164, 92, 0.2);
+  background: rgba(0, 0, 0, 0.15);
+}
+
+.footer-bottom-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: #A99A98;
+  font-size: 11px;
+}
+
+.footer-bottom-tagline span {
+  color: #C9A45C;
+  margin-left: 5px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 767px) {
+  .velora-footer {
+    padding-top: 50px;
+  }
+
+  .footer-bottom {
+    margin-top: 45px;
+  }
+
+  .footer-bottom-content {
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-brand h2 {
+    font-size: 24px;
+  }
+
+  .footer-heading {
+    margin-bottom: 20px;
+  }
+}

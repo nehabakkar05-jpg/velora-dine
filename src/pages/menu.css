@@ -1,0 +1,406 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+/* ==================================
+   VELORA MENU PAGE
+   LUXURY BURGUNDY + CHAMPAGNE GOLD
+================================== */
+
+.velora-menu {
+  font-family: 'DM Sans', sans-serif;
+  color: #211517;
+  background: #F8F0E5;
+  overflow: hidden;
+}
+
+.velora-menu h1,
+.velora-menu h2,
+.velora-menu h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* HERO */
+
+.menu-hero {
+  min-height: 450px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 80px 25px;
+  background:
+    linear-gradient(120deg, rgba(33, 15, 20, 0.92), rgba(74, 16, 28, 0.75)),
+    url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1800&q=90");
+  background-size: cover;
+  background-position: center;
+}
+
+.menu-hero-content {
+  max-width: 750px;
+  animation: menuFadeUp 1s ease;
+}
+
+.menu-eyebrow,
+.menu-gold-label {
+  color: #C9A45C;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.menu-hero h1 {
+  font-size: clamp(48px, 7vw, 85px);
+  color: #F8F0E5;
+  margin: 20px 0;
+}
+
+.menu-hero h1 span {
+  color: #C9A45C;
+  font-style: italic;
+}
+
+.menu-hero p {
+  color: #E9DCD0;
+  font-size: 15px;
+  line-height: 1.9;
+  max-width: 600px;
+  margin: auto;
+}
+
+/* INTRO */
+
+.menu-intro {
+  text-align: center;
+  max-width: 850px;
+  margin: auto;
+  padding: 90px 25px 60px;
+}
+
+.menu-intro h2 {
+  color: #4A101C;
+  font-size: clamp(32px, 4.5vw, 50px);
+  line-height: 1.3;
+  margin: 20px 0;
+}
+
+.menu-intro p {
+  color: #74676A;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* MENU SECTION */
+
+.menu-list-section {
+  padding: 30px 7% 100px;
+  background: linear-gradient(180deg, #F8F0E5, #E9DCD0);
+}
+
+/* CATEGORY FILTER */
+
+.menu-category-filter {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 55px;
+}
+
+.menu-category-filter button {
+  padding: 13px 25px;
+  background: transparent;
+  color: #4A101C;
+  border: 1px solid #C9A45C;
+  font-size: 12px;
+  letter-spacing: 1px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.menu-category-filter button:hover,
+.menu-category-filter button.active {
+  background: #4A101C;
+  color: #F8F0E5;
+  border-color: #4A101C;
+}
+
+/* FOOD GRID */
+
+.menu-food-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.menu-food-card {
+  background: #FFF9F2;
+  border: 1px solid #E2D2C4;
+  box-shadow: 0 12px 30px rgba(74, 16, 28, 0.06);
+  transition: 0.4s ease;
+  overflow: hidden;
+}
+
+.menu-food-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(74, 16, 28, 0.15);
+  border-color: #C9A45C;
+}
+
+.menu-food-image {
+  height: 250px;
+  position: relative;
+  overflow: hidden;
+}
+
+.menu-food-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.menu-food-card:hover .menu-food-image img {
+  transform: scale(1.08);
+}
+
+.menu-food-category {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  background: #4A101C;
+  color: #C9A45C;
+  padding: 8px 14px;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+}
+
+.menu-food-content {
+  padding: 25px;
+}
+
+.menu-food-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.menu-food-heading h3 {
+  color: #4A101C;
+  font-size: 22px;
+  margin: 0;
+}
+
+.menu-food-price {
+  color: #9A763B;
+  font-weight: 700;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.menu-food-content > p {
+  color: #74676A;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 18px 0 25px;
+}
+
+.menu-card-bottom {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px solid #E9DCD0;
+  padding-top: 18px;
+}
+
+.menu-gold-line {
+  width: 35px;
+  height: 2px;
+  background: #C9A45C;
+}
+
+.menu-food-star {
+  color: #9A763B;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+}
+
+/* CHEF SPECIAL */
+
+.menu-chef-special {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #211517;
+  align-items: center;
+}
+
+.menu-chef-image {
+  height: 500px;
+  overflow: hidden;
+}
+
+.menu-chef-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.6s ease;
+}
+
+.menu-chef-image:hover img {
+  transform: scale(1.05);
+}
+
+.menu-chef-content {
+  padding: 65px;
+}
+
+.menu-chef-content h2 {
+  color: #F8F0E5;
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.3;
+  margin: 22px 0;
+}
+
+.menu-chef-content p {
+  color: #D7C3B2;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 35px;
+}
+
+.menu-reserve-btn {
+  display: inline-block;
+  background: #C9A45C;
+  color: #211517;
+  padding: 15px 25px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.menu-reserve-btn:hover {
+  background: #F8F0E5;
+  color: #4A101C;
+  transform: translateY(-3px);
+}
+
+/* CTA */
+
+.menu-cta {
+  text-align: center;
+  padding: 90px 25px;
+  background: linear-gradient(135deg, #4A101C, #211517);
+}
+
+.menu-cta h2 {
+  color: #F8F0E5;
+  font-size: clamp(30px, 4vw, 45px);
+  margin: 20px 0;
+}
+
+.menu-cta p {
+  color: #D7C3B2;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.menu-cta-btn {
+  display: inline-block;
+  background: #C9A45C;
+  color: #211517;
+  text-decoration: none;
+  padding: 15px 30px;
+  font-weight: 700;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.menu-cta-btn:hover {
+  background: #F8F0E5;
+  color: #4A101C;
+  transform: translateY(-3px);
+}
+
+/* ANIMATION */
+
+@keyframes menuFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 992px) {
+  .menu-food-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .menu-chef-content {
+    padding: 40px;
+  }
+
+  .menu-chef-image {
+    height: 420px;
+  }
+}
+
+@media (max-width: 600px) {
+  .menu-hero {
+    min-height: 350px;
+  }
+
+  .menu-intro {
+    padding: 60px 20px 40px;
+  }
+
+  .menu-list-section {
+    padding: 25px 18px 60px;
+  }
+
+  .menu-category-filter {
+    gap: 8px;
+    margin-bottom: 35px;
+  }
+
+  .menu-category-filter button {
+    padding: 10px 14px;
+    font-size: 10px;
+  }
+
+  .menu-food-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .menu-food-image {
+    height: 240px;
+  }
+
+  .menu-chef-special {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-chef-image {
+    height: 300px;
+  }
+
+  .menu-chef-content {
+    padding: 40px 25px;
+  }
+
+  .menu-cta {
+    padding: 65px 20px;
+  }
+}

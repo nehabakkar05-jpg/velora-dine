@@ -1,0 +1,119 @@
+
+/* VELORA WEBSITE GLOBAL CSS */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #F8F0E5;
+  color: #211517;
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+.App {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.velora-menu,
+.velora-contact,
+.velora-home,
+.velora-about,
+.velora-gallery {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+section {
+  width: 100%;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Playfair Display', serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font-family: 'DM Sans', sans-serif;
+}
+
+::selection {
+  background: #4A101C;
+  color: #C9A45C;
+}
+
+/* BOOTSTRAP CONTAINER FIX */
+
+.container-fluid {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F8F0E5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4A101C;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C9A45C;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  #root,
+  body,
+  html {
+    width: 100%;
+    overflow-x: hidden;
+  }
+}

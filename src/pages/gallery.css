@@ -1,0 +1,380 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+/* =================================
+   VELORA GALLERY
+   BURGUNDY + CHAMPAGNE GOLD
+================================= */
+
+.velora-gallery {
+  background: #F8F0E5;
+  color: #211517;
+  font-family: 'DM Sans', sans-serif;
+  overflow: hidden;
+}
+
+.velora-gallery h1,
+.velora-gallery h2,
+.velora-gallery h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* HERO */
+
+.gallery-hero {
+  min-height: 480px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 80px 25px;
+  background:
+    linear-gradient(rgba(33, 15, 20, 0.75), rgba(74, 16, 28, 0.86)),
+    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1800&q=90");
+  background-size: cover;
+  background-position: center;
+}
+
+.gallery-hero-content {
+  max-width: 750px;
+  animation: galleryFadeUp 1s ease;
+}
+
+.gallery-gold-label {
+  color: #C9A45C;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.gallery-hero h1 {
+  color: #F8F0E5;
+  font-size: clamp(45px, 7vw, 85px);
+  margin: 20px 0;
+}
+
+.gallery-hero p {
+  color: #E9DCD0;
+  line-height: 1.9;
+  font-size: 15px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.gallery-divider {
+  width: 65px;
+  height: 2px;
+  background: #C9A45C;
+  margin: 25px auto;
+}
+
+/* INTRO */
+
+.gallery-intro {
+  max-width: 850px;
+  text-align: center;
+  padding: 100px 25px 75px;
+  margin: auto;
+}
+
+.gallery-intro h2 {
+  color: #4A101C;
+  font-size: clamp(35px, 5vw, 55px);
+  line-height: 1.25;
+  margin: 22px 0;
+}
+
+.gallery-intro p {
+  color: #74676A;
+  font-size: 15px;
+  line-height: 1.9;
+  max-width: 650px;
+  margin: auto;
+}
+
+/* GRID SECTION */
+
+.gallery-grid-section {
+  background: #211517;
+  padding: 90px 7%;
+}
+
+.gallery-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 30px;
+  margin-bottom: 45px;
+}
+
+.gallery-section-heading h2 {
+  color: #F8F0E5;
+  font-size: clamp(32px, 4vw, 48px);
+  margin-top: 15px;
+}
+
+.gallery-section-heading p {
+  color: #D7C3B2;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+/* IMAGE GRID */
+
+.velora-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 260px;
+  gap: 18px;
+}
+
+.gallery-card {
+  position: relative;
+  overflow: hidden;
+  background: #4A101C;
+  cursor: pointer;
+}
+
+.gallery-card.gallery-large {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.gallery-card.gallery-tall {
+  grid-row: span 2;
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.8s ease;
+}
+
+.gallery-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(25, 12, 16, 0.92),
+    rgba(25, 12, 16, 0.05) 70%
+  );
+  transition: 0.4s;
+}
+
+.gallery-card:hover img {
+  transform: scale(1.1);
+}
+
+.gallery-card:hover::after {
+  background: linear-gradient(
+    to top,
+    rgba(74, 16, 28, 0.95),
+    rgba(25, 12, 16, 0.15) 75%
+  );
+}
+
+.gallery-card-overlay {
+  position: absolute;
+  bottom: 25px;
+  left: 25px;
+  right: 20px;
+  z-index: 2;
+  transform: translateY(10px);
+  transition: 0.4s ease;
+}
+
+.gallery-card:hover .gallery-card-overlay {
+  transform: translateY(0);
+}
+
+.gallery-card-overlay span {
+  color: #C9A45C;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.gallery-card-overlay h3 {
+  color: #F8F0E5;
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+.gallery-card-line {
+  height: 1px;
+  width: 35px;
+  background: #C9A45C;
+  transition: 0.4s ease;
+}
+
+.gallery-card:hover .gallery-card-line {
+  width: 70px;
+}
+
+.gallery-card-number {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 2;
+  color: #F8F0E5;
+  border: 1px solid rgba(201, 164, 92, 0.6);
+  padding: 8px 12px;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+/* QUOTE */
+
+.gallery-quote {
+  background: #4A101C;
+  text-align: center;
+  padding: 100px 25px;
+}
+
+.gallery-quote h2 {
+  color: #F8F0E5;
+  font-size: clamp(30px, 4.5vw, 52px);
+  line-height: 1.4;
+  margin-top: 25px;
+}
+
+.gallery-quote p {
+  color: #D7C3B2;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-top: 30px;
+}
+
+/* CTA */
+
+.gallery-cta {
+  background: linear-gradient(120deg, #F8F0E5, #E9DCD0);
+  padding: 80px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.gallery-cta h2 {
+  color: #4A101C;
+  font-size: clamp(35px, 5vw, 55px);
+  margin: 20px 0;
+  line-height: 1.25;
+}
+
+.gallery-cta p {
+  color: #74676A;
+  line-height: 1.8;
+  font-size: 14px;
+  max-width: 500px;
+}
+
+.gallery-cta-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.gallery-btn-gold,
+.gallery-btn-outline {
+  padding: 16px 25px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.gallery-btn-gold {
+  background: #4A101C;
+  color: #F8F0E5;
+  border: 1px solid #4A101C;
+}
+
+.gallery-btn-gold:hover {
+  background: #C9A45C;
+  color: #211517;
+  border-color: #C9A45C;
+  transform: translateY(-3px);
+}
+
+.gallery-btn-outline {
+  border: 1px solid #4A101C;
+  color: #4A101C;
+}
+
+.gallery-btn-outline:hover {
+  background: #4A101C;
+  color: #F8F0E5;
+  transform: translateY(-3px);
+}
+
+/* ANIMATION */
+
+@keyframes galleryFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 992px) {
+  .velora-gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 250px;
+  }
+
+  .gallery-cta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 576px) {
+  .gallery-hero {
+    min-height: 350px;
+  }
+
+  .gallery-intro {
+    padding: 65px 20px;
+  }
+
+  .gallery-grid-section {
+    padding: 60px 20px;
+  }
+
+  .gallery-section-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .velora-gallery-grid {
+    grid-template-columns: 1fr;
+    grid-auto-rows: 280px;
+  }
+
+  .gallery-card.gallery-large,
+  .gallery-card.gallery-tall {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+
+  .gallery-quote {
+    padding: 70px 20px;
+  }
+
+  .gallery-cta {
+    padding: 60px 25px;
+  }
+}
